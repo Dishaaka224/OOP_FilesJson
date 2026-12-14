@@ -1,0 +1,15 @@
+/Users/dishaaka/Desktop/OOP_FilesJson/bin/Debug/net10.0/OOP_FilesJson
+/Users/dishaaka/Desktop/OOP_FilesJson/bin/Debug/net10.0/OOP_FilesJson.deps.json
+/Users/dishaaka/Desktop/OOP_FilesJson/bin/Debug/net10.0/OOP_FilesJson.runtimeconfig.json
+/Users/dishaaka/Desktop/OOP_FilesJson/bin/Debug/net10.0/OOP_FilesJson.dll
+/Users/dishaaka/Desktop/OOP_FilesJson/bin/Debug/net10.0/OOP_FilesJson.pdb
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/OOP_FilesJson.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/OOP_FilesJson.AssemblyInfoInputs.cache
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/OOP_FilesJson.AssemblyInfo.cs
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/OOP_FilesJson.csproj.CoreCompileInputs.cache
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/OOP_FilesJson.sourcelink.json
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/OOP_FilesJson.dll
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/refint/OOP_FilesJson.dll
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/OOP_FilesJson.pdb
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/OOP_FilesJson.genruntimeconfig.cache
+/Users/dishaaka/Desktop/OOP_FilesJson/obj/Debug/net10.0/ref/OOP_FilesJson.dll
